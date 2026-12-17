@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vieiradocescaseiros.com.br/sitemap.xml
+Sitemap: https://docevieiracaseiro.com.br/sitemap.xml
